@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* 
+ @apply 为 tailwindcss语法 ，直接使用复用它里面的类名
+*/
+html,
+body,
+#app {
+  @apply h-full w-full;
+}

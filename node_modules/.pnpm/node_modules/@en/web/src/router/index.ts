@@ -1,0 +1,17 @@
+import { createRouter, createWebHistory } from "vue-router";
+import home from "./home/index";
+import workBook from "./work-book/index";
+import setting from "./setting/index";
+import chat from "./chat/index";
+
+const router = createRouter({
+  history: createWebHistory(import.meta.env.BASE_URL),
+  routes: [
+    ...home, // 首页
+    ...workBook, // 词库
+    ...setting, // 设置
+    ...chat, // ai
+  ],
+});
+
+export default router;
